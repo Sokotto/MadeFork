@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1071242252830",
+    "project_id": "madefork-57c17",
+    "storage_bucket": "madefork-57c17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071242252830:android:00c296a53d84b7b81d540f",
+        "android_client_info": {
+          "package_name": "ru.kbk.primekurs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc8KuL6nEvMB0Ssje8ykzTreWYTdmmSWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
